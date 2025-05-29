@@ -1,4 +1,4 @@
-## **Create an email-based account**
+## **Create an email account**
 
 **URL**
 `POST /email/signup/`
@@ -18,7 +18,7 @@
 "accountId":"acc_d336c7ecf3ad9d914afc842e44"
 ```
 
-## **Sign-in to an email-based account**
+## **Sign-in to an email account**
 
 **URL**
 `POST /email/signin/`
@@ -37,7 +37,7 @@
 "accountId":"acc_d336c7ecf3ad9d914afc842e44"
 ```
 
-## **Delete an email-based account**
+## **Delete an email account**
 
 **URL**
 `DELETE /email/`
@@ -55,7 +55,7 @@
 "success":true
 ```
 
-## **Reset an email-based account's password**
+## **Reset an email account's password**
 
 **URL**
 `POST /email/resetPassword/`
@@ -96,7 +96,7 @@
 "bannerColor": "#FF77FF"
 ```
 
-## **Delete an discord-based account**
+## **Delete an discord account**
 
 **URL**
 `DELETE /discord/`
@@ -115,5 +115,5 @@
 
 ## **🚧 WIP / Coming Soon 🚧**
 
-**Change an account to email-based** `POST /changeToEmail/`  
+**Change an account to email** `POST /changeToEmail/`  
 **Change an email-based account's email** `POST /email`
